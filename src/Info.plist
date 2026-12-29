@@ -6,6 +6,8 @@
 	<string>en</string>
 	<key>CFBundleExecutable</key>
 	<string>aegis_desktop</string>
+	<key>CFBundleIconFile</key>
+	<string>logo.icns</string>
 	<key>CFBundleIdentifier</key>
 	<string>local.aegisdesktop</string>
 	<key>CFBundleInfoDictionaryVersion</key>
